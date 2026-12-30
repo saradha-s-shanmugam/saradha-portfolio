@@ -1,0 +1,52 @@
+HOW TO RUN YOUR PORTFOLIO IN VS CODE
+====================================
+
+1. Open VS Code on your laptop.
+2. Click File > Open Folder, and select the "saradha-portfolio" folder.
+3. Open the terminal in VS Code: Terminal > New Terminal.
+4. Type this and press Enter (only needed the first time):
+
+       npm.cmd install
+
+   (Use npm.cmd on your laptop - plain npm is blocked by PowerShell.)
+   Wait until it finishes. This downloads React and Vite for the project.
+
+5. Then type this and press Enter:
+
+       npm.cmd run dev
+
+6. The terminal will show a local address like http://localhost:5173
+   Hold Ctrl and click that address, or copy it into Microsoft Edge.
+   Your portfolio will open in the browser.
+
+7. To stop the website later, click in the terminal and press Ctrl + C.
+
+Note: Node.js must be installed on the laptop for npm to work.
+If "npm" is not recognised, install Node.js from https://nodejs.org/
+(the LTS version), then close and reopen VS Code and try again.
+
+
+HOW TO UPLOAD IT TO GITHUB (USING ONLY GITHUB.COM)
+==================================================
+
+You do not need any extra tools — upload directly on the GitHub website.
+
+1. Go to https://github.com and sign in.
+2. Click the "+" icon at the top right, then "New repository".
+3. Repository name: saradha-portfolio
+   Keep it Public, then click "Create repository".
+4. On the next page, click "uploading an existing file".
+5. Open the "saradha-portfolio" folder on your laptop and select the
+   files and folders INSIDE it:
+       index.html, package.json, package-lock.json, vite.config.js,
+       README.md,
+       HOW_TO_RUN.txt, .gitignore, src folder, public folder
+   IMPORTANT: Do NOT upload the "node_modules" folder or the "dist"
+   folder. They are very big and GitHub does not need them —
+   anyone can recreate them with "npm install".
+6. Drag the selected files into the GitHub upload box and wait for
+   the upload to finish.
+7. Scroll down and click "Commit changes".
+
+Your portfolio code is now on GitHub. The README.md will automatically
+show as the front page of your repository.
