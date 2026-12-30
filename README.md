@@ -1,79 +1,93 @@
 # Saradha Shanmugam — Personal Portfolio
 
-A personal portfolio website for **Saradha Shanmugam**, a third-year B.Tech
-Artificial Intelligence & Machine Learning student at Rajalakshmi Engineering
-College, Chennai. Built with **React JS** during my internship task.
+A premium, placement-focused personal portfolio for **Saradha Shanmugam**, a third-year
+B.Tech Artificial Intelligence & Machine Learning student at Rajalakshmi Engineering
+College, Chennai. Built with **React JS** during my internship task and redesigned for
+campus placements and internship opportunities.
 
-The design uses a light pink–purple **liquid glass + spatial UI** style:
-translucent glass cards with backdrop blur, floating gradient blobs, soft
-layered shadows and gentle animations.
+Design: warm white and light grey background, deep navy primary, violet and electric
+blue accents, spacious layouts, subtle gradients, hover interactions and carefully
+selected glassmorphism.
+
+## Features
+
+- Hero introduction with photo, stats, resume download and social links
+- About section with strengths and education
+- Interactive Skills Explorer (5 categories; click a skill for details — no fake percentages)
+- Project showcase with View Details modal (problem, objective, solution, contribution,
+  process, challenges, learning outcomes)
+- Internship experience (Approtech, Prolync, CII Office)
+- "My Journey" professional timeline with verified milestones
+- Achievements & certifications gallery with category filters and preview modal
+- Recruiter Corner — a 30–60 second profile scan with View My Resume
+- "What I'm Exploring Right Now" current-learning section
+- "Ask Saradha's Portfolio" FAQ assistant (predefined answers from portfolio data, no external API)
+- Contact section with Copy Email and a validated form that opens your email app
+- Responsive (mobile / tablet / desktop), keyboard accessible, reduced-motion respected
 
 ## Sections
 
-- **Home / Profile** — vCard-style profile sidebar with photo initials,
-  role, location, email and social links
-- **About** — summary and strengths
-- **Education** — B.Tech AI & ML (2024–2028) and schooling
-- **Skills** — programming, data & office, database, developer tools and
-  AI tools I use
-- **Projects** — Farm2Home, SkillBridge AI, and this React portfolio
-- **Certifications & Achievements** — Best Paper Award (ICIDA 2026),
-  Microsoft Azure AI Fundamentals (AI-900) Cert Prep, Learning Jira,
-  hackathon shortlisting
-- **Experience** — Event Management Intern, CII Office
-- **Contact** — email, LinkedIn, GitHub and a downloadable resume
+Home · About · Skills · Projects · Experience · My Journey · Achievements ·
+Recruiter Corner · Currently Learning · Contact
 
 ## Tech Stack
 
 - React JS
 - Vite
-- HTML, CSS (liquid glass / spatial UI, responsive design)
+- HTML, CSS (responsive design, glassmorphism accents)
 - JavaScript
+
+No extra libraries — icons are inline SVG and all content lives in one data file.
 
 ## How to Run
 
-You need [Node.js](https://nodejs.org/) installed. Then, in the project
-folder:
+You need [Node.js](https://nodejs.org) installed. Then, in the project folder:
 
-```bash
+```
 npm install
 npm run dev
 ```
 
-Open the local address shown in the terminal (usually
-`http://localhost:5173`) in your browser.
+On Windows PowerShell, if plain `npm` is blocked, use `npm.cmd install` and
+`npm.cmd run dev` instead.
+
+Open the local address shown in the terminal (usually `http://localhost:5173`).
 
 To create the production build:
 
-```bash
+```
 npm run build
 ```
 
 ## Project Structure
 
-```text
+```
 saradha-portfolio/
-├── index.html                  # Page shell
+├── index.html                  # Page shell, title and meta description
 ├── package.json                # Project info and scripts
 ├── public/
+│   ├── profile.jpg             # Profile photo
 │   └── Saradha_Shanmugam_Resume.pdf
 └── src/
     ├── main.jsx                # App entry point
-    ├── App.jsx                 # Page layout (sidebar + sections)
-    ├── index.css               # Liquid glass styles and animations
+    ├── App.jsx                 # Page layout (all sections)
+    ├── index.css               # Design system and responsive styles
     ├── data/
     │   └── portfolio.js        # All portfolio content in one place
     └── components/
-        ├── Navbar.jsx
-        ├── ProfileCard.jsx
-        ├── About.jsx
-        ├── Education.jsx
-        ├── Skills.jsx
-        ├── Projects.jsx
-        ├── Certifications.jsx
-        ├── Experience.jsx
-        ├── Contact.jsx
-        ├── SectionHeading.jsx
+        ├── Navbar.jsx          # Sticky responsive navigation
+        ├── Hero.jsx            # Introduction section
+        ├── About.jsx           # About, strengths and education
+        ├── SkillsExplorer.jsx  # Interactive skills explorer
+        ├── Projects.jsx        # Project cards and detail modal
+        ├── Experience.jsx      # Internship experience
+        ├── Journey.jsx         # Professional journey timeline
+        ├── Achievements.jsx    # Achievements gallery with filters
+        ├── RecruiterCorner.jsx # Recruiter dashboard
+        ├── Exploring.jsx       # Currently learning
+        ├── Contact.jsx         # Contact cards and form
+        ├── FaqAssistant.jsx    # Floating FAQ assistant
+        ├── SectionHeading.jsx  # Reusable section heading
         ├── Reveal.jsx          # Scroll-in animation helper
         └── Icons.jsx           # Inline SVG icons
 ```
@@ -82,6 +96,11 @@ saradha-portfolio/
 
 > Add screenshots of the portfolio here after running it locally.
 > Example: `![Home page](screenshots/home.png)`
+
+## Links
+
+- GitHub repository: https://github.com/saradha-s-shanmugam/saradha-portfolio
+- Live portfolio link: not published yet.
 
 ## Author
 
