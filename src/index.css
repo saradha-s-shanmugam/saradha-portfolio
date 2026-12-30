@@ -133,17 +133,25 @@ button{font:inherit;cursor:pointer}
 
 /* Projects */
 .projects-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;align-items:stretch}
-.project-card{display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
-.project-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lift)}
-.project-visual{position:relative;overflow:hidden;border-radius:16px;height:170px;margin-bottom:20px;
-  background:linear-gradient(140deg,var(--navy),var(--violet) 65%,var(--electric));color:#fff;
-  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px}
-.project-visual.is-large{height:230px}
-.pv-orb{position:absolute;border-radius:50%;filter:blur(34px);opacity:.65}
-.pv-a{width:180px;height:180px;background:#38bdf8;top:-70px;right:-40px}
-.pv-b{width:150px;height:150px;background:#a78bfa;bottom:-70px;left:-30px}
-.pv-initials{position:relative;font-size:3rem;font-weight:800;letter-spacing:.04em}
-.pv-tech{position:relative;font-size:.85rem;opacity:.92;padding:0 16px;text-align:center}
+.project-card{position:relative;display:flex;flex-direction:column;transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.project-card::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.5px;background:var(--grad);
+  -webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask-composite:exclude;
+  opacity:0;transition:opacity .35s;pointer-events:none}
+.project-card:hover{transform:translateY(-8px);box-shadow:0 28px 60px rgba(124,58,237,.24)}
+.project-card:hover::before{opacity:1}
+.project-image-btn{display:block;width:100%;padding:0;border:none;background:none;cursor:pointer;border-radius:16px;margin-bottom:20px}
+.project-image-btn:focus-visible{outline:3px solid var(--electric);outline-offset:3px}
+.project-visual{position:relative;display:block;overflow:hidden;border-radius:16px;aspect-ratio:16/9;background:linear-gradient(140deg,var(--navy),var(--violet) 65%,var(--electric))}
+.project-visual img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.project-card:hover .project-visual img,.project-image-btn:focus-visible .project-visual img{transform:scale(1.09)}
+.project-visual::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(10,18,40,.45));pointer-events:none}
+.project-visual.is-large{aspect-ratio:16/8;margin-bottom:22px}
+.pv-shine{position:absolute;top:0;left:-80%;width:55%;height:100%;z-index:1;pointer-events:none;
+  background:linear-gradient(105deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-18deg);transition:left .7s ease}
+.project-card:hover .pv-shine{left:130%}
+.pv-tag{position:absolute;left:14px;bottom:14px;z-index:2;padding:5px 14px;border-radius:999px;color:#fff;
+  background:rgba(13,27,62,.55);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.35);
+  font-size:.78rem;font-weight:800;text-transform:uppercase;letter-spacing:.07em}
 .project-tag{align-self:flex-start;padding:4px 13px;border-radius:999px;background:rgba(124,58,237,.12);color:var(--violet);
   font-size:.8rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;margin-bottom:12px}
 .project-card p{color:var(--muted)}
@@ -223,7 +231,9 @@ a.contact-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lift)}
 /* Modal */
 .modal-backdrop{position:fixed;inset:0;z-index:100;background:rgba(10,18,40,.62);backdrop-filter:blur(6px);
   display:flex;align-items:flex-start;justify-content:center;padding:34px 18px;overflow-y:auto}
-.modal{position:relative;background:#fff;border-radius:26px;max-width:760px;width:100%;padding:34px;box-shadow:var(--shadow-lift);animation:fadeUp .3s ease}
+.modal{position:relative;background:#fff;border-radius:26px;max-width:760px;width:100%;padding:34px;box-shadow:var(--shadow-lift);animation:modalIn .38s cubic-bezier(.2,.9,.25,1.15)}
+@keyframes modalIn{from{opacity:0;transform:translateY(26px) scale(.96)}to{opacity:1;transform:none}}
+.modal-desc{color:var(--muted);margin:8px 0 16px}
 .modal-cert{max-width:560px}
 .modal-close{position:absolute;top:16px;right:16px;width:40px;height:40px;border-radius:50%;border:1px solid var(--border);
   background:#fff;color:var(--navy);font-size:1.35rem;line-height:1;z-index:2}
