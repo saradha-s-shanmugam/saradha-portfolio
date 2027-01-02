@@ -4,7 +4,7 @@ import About from './components/About.jsx';
 import SkillsExplorer from './components/SkillsExplorer.jsx';
 import Projects from './components/Projects.jsx';
 import Experience from './components/Experience.jsx';
-import Journey from './components/Journey.jsx';
+import Story from './components/Story.jsx';
 import Achievements from './components/Achievements.jsx';
 import RecruiterCorner from './components/RecruiterCorner.jsx';
 import Exploring from './components/Exploring.jsx';
@@ -21,10 +21,10 @@ export default function App() {
       <main>
         <Hero />
         <Reveal><About /></Reveal>
+        <Story />
         <Reveal><SkillsExplorer /></Reveal>
         <Reveal><Projects /></Reveal>
         <Reveal><Experience /></Reveal>
-        <Reveal><Journey /></Reveal>
         <Reveal><Achievements /></Reveal>
         <Reveal><RecruiterCorner /></Reveal>
         <Reveal><Exploring /></Reveal>
@@ -34,7 +34,7 @@ export default function App() {
         <div className="container footer-inner">
           <div>
             <strong>{profile.name}</strong>
-            <p>AI &amp; ML Student · {profile.location}</p>
+            <p>{profile.role} · {profile.location}</p>
           </div>
           <div className="social-row">
             <a className="social-btn" href={profile.github} target="_blank" rel="noreferrer" aria-label="Saradha on GitHub"><GitHubIcon /> GitHub</a>
