@@ -31,7 +31,7 @@ export default function Contact() {
   return (
     <section className="section section-alt" id="contact">
       <div className="container">
-        <SectionHeading eyebrow="Contact" title="Let's Build Something Meaningful Together." />
+        <SectionHeading eyebrow="Contact" title="Have an Opportunity or an Idea? Let's Connect." />
         <p className="section-intro">I am open to internship opportunities and would love to connect.</p>
         <div className="contact-grid">
           <div className="contact-cards">

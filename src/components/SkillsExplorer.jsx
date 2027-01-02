@@ -15,7 +15,7 @@ export default function SkillsExplorer() {
     <section className="section section-alt" id="skills">
       <div className="container">
         <SectionHeading eyebrow="Skills" title="Interactive Skills Explorer" />
-        <p className="section-intro">Choose a category, then click any skill to see what I know, where I have used it, and my practical experience.</p>
+        <p className="section-intro">These are skills I have explored and am learning — basics and practical project experience, not advanced expertise. Choose a category, then click any skill to see where I have used it.</p>
         <Reveal>
           <div className="skills-explorer card">
             <div className="skill-cats" role="tablist" aria-label="Skill categories">
@@ -31,7 +31,7 @@ export default function SkillsExplorer() {
             <article className="skill-detail" key={skill.name} aria-live="polite">
               <h3>{skill.name}</h3>
               <dl>
-                <div><dt>What I know</dt><dd>{skill.know}</dd></div>
+                <div><dt>What I have explored</dt><dd>{skill.know}</dd></div>
                 <div><dt>Where I have used it</dt><dd>{skill.used}</dd></div>
                 <div><dt>Related projects / coursework</dt><dd>{skill.related}</dd></div>
                 <div><dt>Practical experience</dt><dd>{skill.experience}</dd></div>
