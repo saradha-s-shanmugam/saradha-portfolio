@@ -11,14 +11,15 @@ selected glassmorphism.
 
 ## Features
 
-- Hero introduction with photo, stats, resume download and social links
-- About section with strengths and education
+- Premium hero with rotating roles, floating cards, photo, stats, resume download and social links
+- Editorial About section with strengths, interests and education
+- "Beyond the Resume" click-to-explore interactive story (6 chapters)
 - Interactive Skills Explorer (5 categories; click a skill for details — no fake percentages)
 - Project showcase with View Details modal (problem, objective, solution, contribution,
   process, challenges, learning outcomes)
 - Internship experience (Approtech, Prolync, CII Office)
-- "My Journey" professional timeline with verified milestones
-- Achievements & certifications gallery with category filters and preview modal
+- Experience timeline (Approtech, Prolync, CII Office)
+- Achievements & certifications flip-card gallery with category filters and enlarged view
 - Recruiter Corner — a 30–60 second profile scan with View My Resume
 - "What I'm Exploring Right Now" current-learning section
 - "Ask Saradha's Portfolio" FAQ assistant (predefined answers from portfolio data, no external API)
@@ -27,7 +28,7 @@ selected glassmorphism.
 
 ## Sections
 
-Home · About · Skills · Projects · Experience · My Journey · Achievements ·
+Home · About · Story · Skills · Projects · Experience · Achievements ·
 Recruiter Corner · Currently Learning · Contact
 
 ## Tech Stack
