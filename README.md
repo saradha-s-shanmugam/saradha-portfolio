@@ -17,7 +17,6 @@ selected glassmorphism.
 - Interactive Skills Explorer (5 categories; click a skill for details — no fake percentages)
 - Project showcase with View Details modal (problem, objective, solution, contribution,
   process, challenges, learning outcomes)
-- Internship experience (Approtech, Prolync, CII Office)
 - Experience timeline (Approtech, Prolync, CII Office)
 - Achievements & certifications flip-card gallery with category filters and enlarged view
 - Recruiter Corner — a 30–60 second profile scan with View My Resume
@@ -68,6 +67,8 @@ saradha-portfolio/
 ├── package.json                # Project info and scripts
 ├── public/
 │   ├── profile.jpg             # Profile photo
+│   ├── projects/               # Project card images
+│   ├── story/                  # Story chapter illustrations
 │   └── Saradha_Shanmugam_Resume.pdf
 └── src/
     ├── main.jsx                # App entry point
@@ -82,7 +83,7 @@ saradha-portfolio/
         ├── SkillsExplorer.jsx  # Interactive skills explorer
         ├── Projects.jsx        # Project cards and detail modal
         ├── Experience.jsx      # Internship experience
-        ├── Journey.jsx         # Professional journey timeline
+        ├── Story.jsx           # Beyond the Resume interactive story
         ├── Achievements.jsx    # Achievements gallery with filters
         ├── RecruiterCorner.jsx # Recruiter dashboard
         ├── Exploring.jsx       # Currently learning
